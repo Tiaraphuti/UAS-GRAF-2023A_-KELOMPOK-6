@@ -1,0 +1,6 @@
+,min,median,rata2,p90,maks
+Atlet -> jumlah partisipasi,1.0,1.0,1.83,3.0,30.0
+Nomor -> jumlah partisipasi (semua edisi),18.0,222.0,265.44,517.2000000000005,1873.0
+Kontingen -> jumlah partisipasi,1.0,14.0,68.14,190.79999999999973,839.0
+Negara -> jumlah kontingen (edisi),1.0,7.0,6.52,7.0,7.0
+Cabang -> jumlah nomor,1.0,5.0,9.86,23.0,49.0
